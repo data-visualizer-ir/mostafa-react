@@ -4,7 +4,7 @@
 1. Before downloading this repository: 
 ```
 npm install -g create-next-app
-create-next-app init "mostafa-react"
+create-next-app "mostafa-react"
 ```
 
 2. After downloading this repository
