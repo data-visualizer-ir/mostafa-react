@@ -1,0 +1,13 @@
+.profileTable td{
+    background-color: #fff;
+}
+
+.profileTable td span{
+    display: block;
+    min-height: 28px;
+    padding: 2px;
+}
+
+.profileTable td{
+    text-align: left;
+}

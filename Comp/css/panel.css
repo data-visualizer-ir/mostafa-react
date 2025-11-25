@@ -1,0 +1,114 @@
+
+.text-white{
+  color: #fff;
+}
+
+.irs{
+  font-family: IRANSans;
+  font-size: 12px;
+}
+
+.fa{
+  font-family: IRANSans;
+  direction: rtl;
+  font-size: 12px;
+}
+
+.fa-bold{
+  direction: rtl;
+  font-size: 12px;
+  font-family: IRANSansWeb;
+}
+
+.h3 {
+  font-size: large !important;
+}
+
+.btn { 
+  color: #fff;
+  padding: .5em 1em;  
+  background-color: #318CE7;
+  border: none;
+  /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.btn:hover{
+  background-color: #007FFF;
+  /* border: none; */
+}
+
+/*  scss */
+.m-3 {
+  margin: 3em;
+}
+.m-2 {
+  margin: 2em;
+}
+.m-1 {
+  margin: 1em;
+}
+
+
+
+#login  {
+    background: linear-gradient(to top, rgb(136, 136, 136,.3), rgba(136, 136, 136, 0.3)), 
+    url('/Authorized/index/img/home.png') ;
+    background-size: cover;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #login .card {
+    background-color: rgba(229, 228, 255, 0.3);
+  } 
+  #login h6 {
+    line-height: 1.7;
+  }
+  
+  #login .form-check {
+    margin-bottom: 0!important;
+  }
+  #login .md-form label {
+    color: #ffffff;
+  }
+  #login .md-form input[type=mobile]:focus:not([readonly])+label,
+  #login .md-form input[type=password]:focus:not([readonly])+label,
+  #login .md-form input[type=email]:focus:not([readonly])+label {
+    color: #8EDEF8;
+  }
+  #login .md-form input[type=mobile]:focus:not([readonly]),
+  #login .md-form input[type=password]:focus:not([readonly]),
+  #login .md-form input[type=email]:focus:not([readonly]) {
+    border-bottom: 1px solid #8EDEF8;
+    box-shadow: 0 1px 0 0 #8EDEF8;
+  }
+  
+  /* ----------------------------------- */
+  /*        for otp inputs            */
+  /* ----------------------------------- */
+    /* Chrome, Safari, Edge, Opera */
+    .otp-form-psy input::-webkit-outer-spin-button,
+    .otp-form-psy input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0; 
+    }
+    
+    /* Firefox */
+    .otp-form-psy input{
+      -moz-appearance: textfield;
+    }
+    
+    .otp-form-psy input{
+      /* width: 400px; */
+      font-size: 2em;
+      /* text-align: center;  */
+    }
+  
+    input.form-control{
+      border: none; 
+    }
+   

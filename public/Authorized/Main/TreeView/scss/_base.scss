@@ -1,0 +1,27 @@
+
+div.TreeView ul > div > div >li{
+    list-style: none;
+}
+
+.sh-hover:hover{
+    color: blue !important;
+}
+
+//
+[draggable]:hover{
+    cursor: pointer;
+}
+
+// 
+[draggable] > .icon{
+    opacity: 0%;
+}
+[draggable]:hover > .icon{
+    opacity: 100%;
+}
+
+//
+.submitButtons{
+    left: 400px;
+    bottom: 0;
+}

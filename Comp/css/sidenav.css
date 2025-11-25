@@ -1,0 +1,41 @@
+
+
+.sidenav-label{
+    cursor: pointer;
+    padding: 10px;
+}
+ 
+.sidenav-item{
+    padding: 5px 10px;
+    text-decoration: none; 
+    display: block; 
+    color: #51423c;
+    font-size: 13px;
+}
+
+.sidenav-label span,
+.sidenav-item span{
+    user-select: none;
+}
+
+.sidenav-label:hover,
+.sidenav-item:hover{
+    color: gray
+}
+
+.browser-default.sidenav-select-country {
+    display: inline !important;
+}
+
+
+/* ----------------------------------------------- */
+/*   panel > admin > sidenav     */
+/* ----------------------------------------------- */
+
+.sidenav-edit-item:hover,
+.sidenav-edit-label:hover{
+    background: #aaa;
+    user-select: none;
+    cursor: pointer;
+    width: 300px;
+}

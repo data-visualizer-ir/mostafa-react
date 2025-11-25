@@ -1,0 +1,41 @@
+/* just this page */
+ul > li {
+    list-style: none;
+}
+h2, h1{
+    margin-bottom: .12em;
+}
+
+/* New Element */
+.newElement{
+    overflow: hidden;
+    height: .5em;
+    opacity: 0%;
+    transition: all .2s ease-in .01s;
+}
+.newElement:hover{
+    height: 2.5em;
+    opacity: 100%;
+    transition: all .2s ease-in .01s;
+} 
+
+/* trash icon */
+.Element .fa.fa-trash{
+    opacity: 0%;
+    transition: all .5s ease-in .01s;
+}
+.Element:hover .fa.fa-trash{ 
+    opacity: 100%;
+    transition: all .5s ease-in .01s;
+} 
+
+.rtl-bold,
+.rtl{
+    direction: rtl;
+    text-align: right;
+    font-family: IRANSans;
+}
+
+.rtl-bold{
+    font-family: IRANSansWeb;  
+}

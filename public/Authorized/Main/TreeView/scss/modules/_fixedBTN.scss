@@ -1,0 +1,23 @@
+.list-adding{ 
+    transition: .4s all; 
+    bottom: 0;
+    opacity: 0%;
+    height: 0; 
+    right: 20px;
+    width: 100px;   
+  }  
+  .list-adding li{
+    list-style: none;
+  }
+  .list-adding a:hover{
+    box-shadow: 0 5px 8px lightgray;
+  }
+  #add_icon:hover .list-adding{
+    transition: .4s all;
+    bottom: 64px;
+    height: 200px;
+    opacity: 100%; 
+  }
+  #add_icon{
+    z-index: 100;
+  }
