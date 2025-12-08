@@ -1,7 +1,7 @@
 import { Component } from "react"
 import Head from "next/head"
 
- 
+import argumentsTemplate from "./argumentsTemplate";
 import VerticalNavigationFree from "../VerticalNavigationFree";
 import LeftSide from "./LeftSide";
 import RightSide from "./RightSide";
@@ -10,18 +10,22 @@ import BackwardBTN from "../BackwardBTN";
 
 
 // 
-export default class HealthCashFlow extends Component{
+export default class HealthAccountPayable extends Component{
     constructor(props){
         super(props) 
         this.state = {
-            // converted: argumentsTemplate,
-            filteredMonth: null,
+            converted: argumentsTemplate
         } 
     }
- 
+
 
     // 
     render() {
+        
+        var {converted} = this.state 
+        var role = location.pathname.split("/")[2]
+        
+        // 
         return (
             <div  style={{ fontFamily: "Roboto, sans-serif"}} >
 
@@ -40,11 +44,15 @@ export default class HealthCashFlow extends Component{
                         
                         <div className="d-inline">
                             <h3 className="h2 grey-text">
-                                Financial Health - Cash Flow
+                                Financial Health - Account Payable
                             </h3>
+                            
                             <BackwardBTN />
+                            
                         </div> 
 
+                        {/* filter  */}
+                        <div className="d-none"> </div>
 
                     </div>
 
@@ -57,10 +65,10 @@ export default class HealthCashFlow extends Component{
                     <div className="position-relative d-flex  flex-wrap mt-2" style={{paddingLeft: 15}} id="is-top-btns">
 
                         {/*  */}
-                        <LeftSide />
+                        <LeftSide data={converted['leftside']} />
 
                         {/*  */}
-                        {/* <RightSide /> */}
+                        <RightSide data={converted['rightside']} />
 
                     </div>
   

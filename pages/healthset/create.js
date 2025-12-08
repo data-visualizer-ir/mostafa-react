@@ -1,7 +1,7 @@
 import React, { Component } from "react"
   
 
-import DashboardView from "Comp/pages3-health/panel.admin.healthset.create"
+import DashboardView from "Comp/healthset.create"
 
 
 // any time you make change here you should change for user the same changes, too.

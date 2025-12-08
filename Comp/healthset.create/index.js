@@ -1,7 +1,7 @@
 import { Component } from "react";
-import HealthOverview from "./healthoverview";  
-import HealthCashFlow from "./HealthCashFlow";
-import HealthBalanceSheet from "./HealthBalanceSheet";
+import HealthAccountPayable from "./HealthAccountPayable";
+import HealthAccountReceivable from "./HealthAccountReceivable";
+
 
 
 // 
@@ -31,9 +31,8 @@ export default class DashboardView extends Component{
         // 
         switch (dash) { 
 
-            case "cf": return <HealthCashFlow {...this.props} />
-            case "bs": return <HealthBalanceSheet {...this.props} />
-            default: return <HealthOverview {...this.props} />
+            case "ap": return <HealthAccountPayable {...this.props} />
+            default: return <HealthAccountReceivable {...this.props} />
         }
 
         

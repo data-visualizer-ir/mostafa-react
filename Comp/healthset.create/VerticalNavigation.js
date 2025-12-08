@@ -58,7 +58,7 @@ export default class VerticalNavigation extends Component{
                     </a>
                 </div>
                 <div className="p-2" >
-                    <a href={"/panel/"+role+"/healthset/create?id=5&dash=ap"}>
+                    <a href={"/healthset/create?id=5&dash=ap"}>
                         <img src="/healthdashicons/nav8.jpg" width={40} height={40} />
                     </a>
                 </div>
